@@ -41,7 +41,7 @@ hs.addSlideshow({
 
 // Add the slideshow controller for bracelets (multi-view: side/colour/top views)
 hs.addSlideshow({
-	slideshowGroup: ['brace-rokasho', 'brace-laramie', 'brace-minoo', 'brace-marconi', 'brace-murano', 'brace-zamist', 'brace-pawlowo', 'brace-babadag', 'brace-sibiu'],
+	slideshowGroup: ['brace-rokasho', 'brace-laramie', 'brace-minoo', 'brace-marconi', 'brace-murano', 'brace-zamist', 'brace-pawlowo', 'brace-babadag', 'brace-sibiu', 'brace-plano'],
 	interval: 5000,
 	repeat: true,
 	useControls: true,
